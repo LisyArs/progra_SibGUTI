@@ -1,6 +1,52 @@
-# Комментарии начинаются с решётки
-*.log          # игнорировать все .log файлы
-build/         # игнорировать папку build целиком
-.env           # скрыть файл с секретами
-!important.log # исключение: этот файл всё равно отслеживать
-.png
+# === 1. Python: кэш и скомпилированные файлы ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === 2. Виртуальные окружения (venv) ===
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# === 3. Сборка, пакеты и дистрибутивы ===
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# === 4. Тесты, логи и временные файлы ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.tmp
+*.temp
+*.bak
+
+# === 5. Секреты, ключи и настройки окружения ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# === 6. Редакторы кода и IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === 7. Системные файлы ОС (Windows, macOS, Linux) ===
+.DS_Store
+Thumbs.db
+desktop.ini
